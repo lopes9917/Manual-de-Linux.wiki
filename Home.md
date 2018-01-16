@@ -18,8 +18,8 @@ Lista os conteúdos de um directório.
 * `sudo apt-get install supertux`
 `grip` "nome do ficheiro markdown" `--user` "user da conta GIthHub" `--pass` 
 "password da conta GitHub"
-* `export http_proxy=http://172.16.10.253:8080`
-* `export https_proxy=https://172.16.10.253:8080`
+* `export http_proxy=http://(ip):8080
+* `export https_proxy=https://(ip):8080`
 * `nano .bshrc` 
 
 
