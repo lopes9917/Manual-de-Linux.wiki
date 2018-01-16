@@ -66,3 +66,6 @@ Exemplos de File System:
  
 /ficheiros de configuração `/etc`
 
+/ficheiro de Nomes de Directorio `/opt`
+
+**/home - é onde se localiza os ficheiros de um utilizador**
