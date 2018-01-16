@@ -114,4 +114,6 @@ Is the information correct? [Y/n] y
 
 **Para tirar as permissoes dos users** `sudo chmod o-r (nome do user) -R`
 
+**Para apagar pastas/ficheiros** `rm (nome da pasta/ficheiro)`
+
 
