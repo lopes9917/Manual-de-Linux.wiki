@@ -69,3 +69,31 @@ Exemplos de File System:
 /ficheiro de Nomes de Directorio `/opt`
 
 **/home - é onde se localiza os ficheiros de um utilizador**
+
+### Como criar users/grupos 
+
+
+`sudo su`- para entrar na permissão de admin
+`adduser (nome do user)`- para criar um utilizador
+
+* Exemplo:
+ 
+**trainee-VirtualBox trainee**# adduser
+adduser: Only one or two names allowed.
+**trainee-VirtualBox trainee** # adduser rui
+Adding user `rui' ...
+Adding new group `rui' (1001) ...
+Adding new user `rui' (1001) with group `rui' ...
+Creating home directory `/home/rui' ...
+Copying files from `/etc/skel' ...
+Enter new UNIX password: 
+Retype new UNIX password: 
+passwd: password updated successfully
+Changing the user information for rui
+Enter the new value, or press ENTER for the default
+	Full Name []: Rui Marrao
+	Room Number []: 
+	Work Phone []: 
+	Home Phone []: 
+	Other []
+Is the information correct? [Y/n] y
