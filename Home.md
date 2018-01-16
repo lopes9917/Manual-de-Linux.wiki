@@ -107,3 +107,5 @@ Is the information correct? [Y/n] y
 **Para trocar um nome de um directorio** `mv (nome do directorio)  (novo nome)`
 
 **Para criar um novo grupo** `sudo addgroup (nome)`
+
+**Para dar premissões a um grupo de um user** `usermod (nome do user) -a -G (nome do grupo)` depois `sudo !!`
