@@ -112,3 +112,6 @@ Is the information correct? [Y/n] y
 
 **Para colocar directorio no grupo** `chown (nome do utilizador): (grupo) (grupo)/`
 
+**Para tirar as permissoes dos users** `sudo chmod o-r (nome do user) -R`
+
+
