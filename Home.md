@@ -99,3 +99,11 @@ Enter the new value, or press ENTER for the default
 Is the information correct? [Y/n] y
 
 **Para entrar no user criado** `su (nome do user)`
+
+**Para entrar na home do user** `cd /home/rita/`
+
+**Para criar um directorio**  `mkdir (nome)`
+
+**Para trocar um nome de um directorio** `mv (nome do directorio)  (novo nome)`
+
+**Para criar um novo grupo** `sudo addgroup (nome)`
