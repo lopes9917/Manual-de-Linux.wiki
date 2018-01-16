@@ -48,3 +48,21 @@ O File system determina a forma como os dados são gravados a nível físico e l
 |`/` | root ou raiz do sistema |
 | `/bin` | binários/executáveis transversais ao sistema |
 | `/etc` | Ficheiros de configuração de aplicações instaladas no sistema |
+
+
+### O que é um file system
+O File system determina como os  programas vão ser instalados nas pastas.
+Exemplos de File System:
+* EXT'S
+* NTFS
+* FAT 32
+
+## Tipos de Ficheiros:
+/Ficheiros de Janelas `/usr /lib`   `/usr /share`
+
+/Ficheiros de hardware `/DEV`
+
+/Ficheiros de BaseDeDados `/YAR`
+ 
+/ficheiros de configuração `/etc`
+
