@@ -97,3 +97,5 @@ Enter the new value, or press ENTER for the default
 	Home Phone []: 
 	Other []
 Is the information correct? [Y/n] y
+
+**Para entrar no user criado** `su (nome do user)`
