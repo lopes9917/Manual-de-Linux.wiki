@@ -109,3 +109,6 @@ Is the information correct? [Y/n] y
 **Para criar um novo grupo** `sudo addgroup (nome)`
 
 **Para dar premissões a um grupo de um user** `usermod (nome do user) -a -G (nome do grupo)` depois `sudo !!`
+
+**Para colocar directorio no grupo** `chown (nome do utilizador): (grupo) (grupo)/`
+
