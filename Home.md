@@ -116,4 +116,7 @@ Is the information correct? [Y/n] y
 
 **Para apagar pastas/ficheiros** `rm (nome da pasta/ficheiro)`
 
+**Para apagar grupo** `rm -R (nome da grupo)/
+
+
 
